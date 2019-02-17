@@ -13,3 +13,16 @@ Welcome to the Learning-Python wiki!
 - Network
  - Socket
     https://qiita.com/__init__/items/5c89fa5b37b8c5ed32a4
+
+- Numpy
+
+- SciPy
+
+- Scikit-Learn
+
+- Matplotlib
+
+- Jupyter Notebook
+
+- Pandas
+
