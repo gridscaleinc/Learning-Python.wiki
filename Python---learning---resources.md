@@ -26,3 +26,8 @@ Welcome to the Learning-Python wiki!
 
 - Pandas
 
+-- data source
+https://www.quandl.com
+
+trueshare
+
