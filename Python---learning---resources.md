@@ -7,7 +7,7 @@ Welcome to the Learning-Python wiki!
  - Deep Learning  
     MASK-R-CNN  
     https://mp.weixin.qq.com/s/Hc_t1-Qd0N-_BfKjwa-_Gw  
- - CNN
+ - CNN  
    https://deepage.net/deep_learning/2016/11/07/convolutional_neural_network.html
 
 - Network
