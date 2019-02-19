@@ -37,3 +37,5 @@ https://mp.weixin.qq.com/s/mQd6BReZmlcnSDK6lYGDbA
 AI データ：  
 https://gengo.ai/ja/datasets/the-50-best-free-datasets-for-machine-learning/
 
+画像処理：  
+https://mp.weixin.qq.com/s/z6X9cz8TDFIyMOSGkZRkMQ
