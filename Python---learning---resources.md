@@ -31,9 +31,9 @@ https://www.quandl.com
 
 trueshare
 
--- Matplotlib sample:
+-- Matplotlib sample:  
 https://mp.weixin.qq.com/s/mQd6BReZmlcnSDK6lYGDbA
 
-AI データ：
+AI データ：  
 https://gengo.ai/ja/datasets/the-50-best-free-datasets-for-machine-learning/
 
